@@ -1,10 +1,10 @@
-# Bingo: Privacy Policy
+# Squarely: Privacy Policy
 
 Last updated: 12/18/2026
 
-Bingo is a Discord bot that runs phrase bingo games in servers. This page explains what it stores. The same summary is available in Discord with `/privacy`.
+Squarely is a Discord bot that runs phrase bingo games in servers. This page explains what it stores. The same summary is available in Discord with `/privacy`.
 
-## What Bingo stores
+## What Squarely stores
 
 - **Games:** the title, word list, server ID, channel ID, message ID, times, and the user ID of the host.
 - **Cards:** your Discord user ID, your card (which phrases are on it) and the squares you marked.
@@ -12,7 +12,7 @@ Bingo is a Discord bot that runs phrase bingo games in servers. This page explai
 - **Templates and settings:** word lists a server saved (with the user ID of who saved them), leaderboard seasons, and the role IDs a server chose for hosts and winners.
 - **Server and user IDs in error reports:** if something breaks, the developer receives an error report that can include a server ID.
 
-Bingo does not read your messages. It does not use any privileged Discord permissions, and it never sends direct messages.
+Squarely does not read your messages. It does not use any privileged Discord permissions, and it never sends direct messages.
 
 ## Picture of your card
 
