@@ -16,9 +16,9 @@ Squarely does not read your messages. It does not use any privileged Discord per
 
 ## Picture of your card
 
-Your card is drawn by a service on Cloudflare. To draw it, the card's phrases and which squares are marked are sent to Cloudflare inside the picture's web address. Your name and Discord ID are not included, and Cloudflare is not asked to store the pictures or requests for Bingo.
+Your card is drawn by a service on Cloudflare. To draw it, the card's phrases and which squares are marked are sent to Cloudflare inside the picture's web address. Your name and Discord ID are not included, and Cloudflare is not asked to store the pictures or requests for Squarely.
 
-## What Bingo does not do
+## What Squarely does not do
 
 Your data is never sold or shared, and never combined across servers to build a profile of you. A server's wins are only shown in that server.
 
