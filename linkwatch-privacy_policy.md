@@ -24,7 +24,7 @@ LinkWatch can't read your messages. It uses no privileged intents and never send
 
 ## Error reports and logs
 
-If something breaks, technical details are written to the bot's log and may be sent to a private Discord channel that only we can see. They can include a server's ID. We use them only to fix problems. Logs and reports are deleted after [LOG AND REPORT RETENTION PERIOD].
+If something breaks, technical details are written to the bot's log and may be sent to a private Discord channel that only we can see. They can include a server's ID. We use them only to fix problems. Logs and reports are deleted after 1 month.
 
 ## Who receives data
 
