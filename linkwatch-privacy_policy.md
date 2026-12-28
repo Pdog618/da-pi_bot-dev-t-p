@@ -62,4 +62,4 @@ If this policy changes, we'll update the date at the top. We'll announce importa
 
 ## Contact
 
-https://discord.gg/RTtzmS56nT
+discord.gg/gJRACEdk6D
