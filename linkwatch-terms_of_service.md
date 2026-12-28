@@ -63,4 +63,4 @@ LinkWatch is an independent bot. It isn't made, endorsed or sponsored by Discord
 
 ## Contact
 
-https://discord.gg/RTtzmS56nT
+discord.gg/gJRACEdk6D
